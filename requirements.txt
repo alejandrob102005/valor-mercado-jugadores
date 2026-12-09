@@ -2,5 +2,9 @@ streamlit>=1.40
 pandas
 numpy
 xgboost
+scikit-learn
 shap
 plotly
+matplotlib
+seaborn
+requests
